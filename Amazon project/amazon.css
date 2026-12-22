@@ -1,0 +1,1444 @@
+body{
+    background-color:rgb(227, 231, 230);
+  
+    
+ }
+.navbar img {
+    width:90px;
+    height: 30px;
+    padding-left:10px ;
+    margin-top:5px;
+}
+
+*{
+    margin: 0px;
+    padding: 0;
+    text-decoration: none;
+    list-style:none;
+    box-sizing: border-box;
+    
+}
+nav{
+    background-color:rgb(5, 25, 25);
+    height: 40px;
+    width: 100%;
+}
+
+nav ul{
+    float: right;
+    display: flex;
+    gap:2px;
+    align-items: center;
+    margin-right:4px;
+  
+}
+
+nav ul li{
+    display:flex;
+    margin-top: 8px;
+   
+    
+    
+}
+
+nav ul li a{
+    color: white;
+    font-size:9px;
+    text-transform:capitalize;
+    font-family: Arial, Helvetica, sans-serif;
+   
+}
+
+nav ul li .l1{
+    font-size:10px;
+    font-weight: bold;
+    margin-right:30px ;
+   
+}
+
+
+
+ul button{
+    width:25px;
+    height:25px;
+    /* margin-top:10px; */
+    margin-left: -10px;
+    outline:none ;
+    font-size:10px;
+    border: none;
+    /* border-radius: 4px 0px 0px 4px; */
+    cursor:p;
+    background-color: rgb(239, 234, 227);
+}
+
+ul input{
+    width:320px;
+    height:25px;
+    /* margin-top:10px; */
+    margin-left:-5px ;
+    border:none ;
+    text-align: center;
+    font-size:10px;
+
+}
+
+ul li .p1{
+    font-size:25px;
+    padding-right:5px ;
+}
+
+ul li .p2{
+    font-size:12px;
+    margin-left:2px ;
+
+}
+
+.pp{
+    height: 25px;
+    width: 100%;
+    background-color:rgba(1, 18, 35, 0.852);
+
+}
+.pp ul{
+    float: left;
+    display: flex;
+    gap:px;
+    align-items: center;
+
+}
+
+.pp ul li{
+    display:flex;
+    text-align: center;
+    margin-left:20px ;
+    margin-top:2px;
+
+}
+.pp ul li a{
+    color: white;
+    font-size:9px;
+    text-transform:capitalize;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+
+}
+
+.navbar li img{
+    width: 20px;
+    height: 10px;
+    margin-right: 7px;
+} 
+
+.del img{
+    height:280px;
+    width: 100%;
+    /* box-shadow: 0px 140px rgba(114, 33, 33, 0.12); */
+   }
+
+   .card-container{
+    display: flex;
+    margin-left:8px;
+   }
+
+   .card{
+      margin:8px;
+      position: relative;
+      bottom:120px;
+      background-color:white;
+      /* margin-right:50px; */
+
+   }
+
+   .container{
+    height: 280px;
+    width:260px;
+    display:grid;
+    grid-template-columns:1fr 1fr 1fr 1fr;
+    gap:10px;
+    
+          
+   }
+    
+
+
+   .div1{
+    font-family: Arial,;
+    font-size:10px;
+    margin-top:30px;
+    
+    }
+
+   .div2{
+       font-family: Arial,;
+       font-size:10px;
+       margin-top:30px;
+       
+   }
+
+   #p{
+    margin-top:5px;
+    margin-left:7px;
+    cursor: pointer;
+   }
+
+   #pa{
+    font-family:Arial, Helvetica, sans-serif;
+    font-size:10px;
+    margin-top:30px;
+    margin-left:10px;
+    
+   }
+
+   #qot{
+    font-family:Arial, Helvetica, sans-serif;
+    font-weight:bold;
+    font-size:15px;
+    margin-top:15px;
+    margin-left:15px;
+   }
+
+     .Am{
+        height: 280px;
+        width:260px;
+        
+
+     }
+
+     .vic{
+        height: 280px;
+        width:260px;
+        display:grid;
+        grid-template-columns:1fr 1fr 1fr 1fr;
+        gap:10px;
+     }
+     .mi{
+        margin-top:10px;
+        margin-left:15px;
+     }
+
+     .mis{
+        margin-top:20px;
+        margin-left:15px;
+     }
+
+     .kel{
+        margin-top:10px;
+     }
+
+     .di{
+        margin-top:20px;
+     }
+    
+     #mit{
+        font-family:sans-serif;
+        font-size:9px;
+     }
+
+    #spec{
+        font-family: Arial, Helvetica, sans-serif;
+        font-size:14px;
+        margin-top:20px;
+        margin-left:10px;
+        font-weight:bold;
+    }
+    
+    #ap{
+        font-family: sans-serif;
+        font-size:9px;
+        margin-top:20px;
+    }
+
+    #ap a:hover{
+        color:rgb(207, 8, 8);
+    }
+
+
+
+    .vise{
+        height: 280px;
+        width:260px;
+    }
+
+
+    .sms img{
+        width:200px;
+        height:180px;
+        margin-top:10px;
+        margin-left:20px;
+    }
+
+    #top{
+        font-family: Arial, Helvetica, sans-serif;
+        font-size:14px;
+        margin-top:20px;
+        margin-left:10px;
+        font-weight: bold;
+    }
+
+    #up{
+        font-family:sans-serif;
+        font-size:9px;
+        background-color:rgb(226, 10, 10);
+        width:60px;
+        height:12px;
+        color:white; 
+        text-align: center;
+        margin-left:10px;
+        
+    }
+
+    #ul{
+        font-family:sans-serif;
+        font-size:9px;
+        color: rgb(205, 5, 5);
+        font-weight: bold;
+        margin-left:5px;
+    }
+
+    #id{
+        font-family:sans-serif;
+        font-size:10px;
+        margin-left:10px;
+    }
+    
+
+    #id1{
+        font-family:sans-serif;
+        font-size:9px;
+        margin-left:10px;
+        margin-top:20px;
+    }
+
+    #id1 a:hover{
+        color:rgb(207, 8, 8);
+    }
+
+
+
+    .sav{
+        height: 280px;
+        width:260px;
+        display:grid;
+        grid-template-columns:1fr 1fr 1fr 1fr;
+        gap:10px;
+    }
+
+    #jea{
+        font-family: sans-serif;
+        font-size:9px;
+    }
+
+    .boot{
+        margin-top:10px;
+        margin-left:15px;
+    }
+
+    .bos{
+        margin-top:20px;
+        margin-left:15px;
+    }
+
+    .Boss{
+        margin-top:10px;
+    }
+
+    .Big{
+        margin-top:20px;
+    }
+
+    #fas{
+        font-family: Arial, Helvetica, sans-serif;
+        font-size:14px;
+        margin-top:10px;
+        margin-left:10px;
+    }
+    
+    #id2{
+        font-family: sans-serif;
+        font-size:9px;
+        margin-top:20px;
+    }
+    #id2 a:hover{
+        color:rgb(207, 8, 8);
+    }
+
+     #po{
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight:bold;
+        font-size:16px;
+        margin:10px;
+     }
+
+     #pop{
+        font-family: Arial;
+        font-size:9px;
+        margin-top:10px;
+        margin-left:10px;
+     }
+   .Am img{
+    width:230px;
+    height:235px;
+    margin-left:15px;
+   
+   }
+
+   .card2{
+        height:280px;
+        width:260px;
+        
+      }
+      .card2 img{
+        width:230px;
+        height:235px;
+        margin-left:15px;
+      }
+
+      #cap{
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight:bold;
+        font-size:16px;
+        margin:10px;
+      }
+
+      .likes{
+        width:260px;
+        height:280px;
+        padding:15px;
+      }
+
+      .sin img{
+        width:230px;
+        height:220px;
+        margin-top:10px;
+      }
+
+      #sell{
+        font-family: Arial, Helvetica, sans-serif;
+        font-size:14px;
+        font-weight: bold;
+        margin-top:10px;
+      }
+
+      #now{
+        font-family: sans-serif;
+        font-size:9px;
+        margin-top:20px;
+      }
+
+    #now a:hover{
+        color:rgb(219, 4, 4);
+    }
+
+   
+    .trens{
+        width:260px;
+        height:280px;
+        display:grid;
+        grid-template-columns:1fr 1fr 1fr 1fr;
+       gap: 10px;
+    }
+    
+    #pus{
+        font-size:8px;
+        font-family:sans-serif;
+    }
+
+    #yop{
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight:bold;
+        font-size:14px;
+        margin-top:15px;
+        margin-left:10px;
+    }
+
+    .car{
+        margin-top:10px;
+        margin-left:15px;
+    }
+
+    .alter{
+        margin-top:20px;
+        margin-left:15px;
+    }
+
+    .puse{
+        margin-top:10px;
+        
+    }
+
+    .less{
+        margin-top:20px;
+    }
+
+    
+    #Exp{
+        font-family: sans-serif;
+        font-size:9px;
+        margin-top:20px;
+    }
+
+    #Exp a:hover{
+        color: rgb(224, 2, 2);
+    }
+
+
+    .Home{
+        width:260px;
+        height:280px;
+        padding:15px;
+    }
+
+    .Home img{
+        width:230px;
+        height:220px;
+        margin-top:10px;
+    }
+
+    #home{
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bold;
+        font-size:14px;
+        margin-top:5px;
+    }
+
+    #hell{
+        font-family: sans-serif;
+        font-size:9px;
+        margin-top:20px;
+    }
+
+    #hell a:hover{
+        color:rgb(224, 3, 3);
+    }
+      
+    .text{
+        width: 80%;
+        height: 180px;
+        padding:10px;
+    }
+
+     .text ul{
+        float: left;
+        display: flex;
+        align-items: center;
+        
+     }
+    
+      
+     .text ul li{
+       margin-left:13px;
+        margin-top: 5px;
+       
+        
+     }
+    .text ul li img{
+           width:100px;
+           height:130px;
+    }
+
+    #book{
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bold;
+        font-size:14px;
+        margin-left:5px;
+    }
+
+    .most{
+        width: 80%;
+        height: 180px;
+        padding:10px;
+        margin-top:20px;
+    }
+
+    .most ul li img{
+               width:100px;
+               height:130px;
+    }
+
+    .most ul{
+        float: left;
+        display: flex;
+        align-items: center;
+    }
+
+    .most ul li{
+        margin-left:13px;
+        margin-top: 5px;
+    }
+
+    #for{
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bold;
+        font-size:14px;
+        margin-left:7px;
+        margin-top: 4px;;
+    }
+    
+   
+    .svg{
+        width: 260px;
+        height:280px;
+       padding:20px;
+    }
+
+    .svg img{
+        width:220px;
+        height:190px;
+        margin-top:5px;
+    }
+
+    #way{
+        font-size:14px;
+        font-family:Arial, Helvetica, sans-serif;
+        font-weight: bold;
+        /* margin-top:5px; */
+        margin-left:5px;
+    }
+
+    #spell{
+        font-family: sans-serif;
+        font-size:9px;
+        margin-top:12px;
+    }
+
+    #spell a:hover{
+        color:rgb(224, 3, 3);
+    }
+
+
+    .savvy{
+        width: 260px;
+        height:280px;
+        padding:20px; 
+    }
+
+    .savvy img{
+        width:220px;
+        height:190px;
+        margin-top:5px;
+    }
+
+    #Nope{
+        font-family: Arial, Helvetica, sans-serif;
+        font-size:14px;
+        font-weight:bold;
+        /* margin-top:5px; */
+    }
+
+    #nop{
+        font-family: sans-serif;
+        font-size:9px;
+        margin-top:12px;
+    }
+
+    #nop a:hover{
+        color:rgb(224, 3, 3);
+    }
+
+    .Sav{
+        width: 260px;
+        height:280px;
+        padding:20px;  
+    }
+
+    .Sav img{
+        width:220px;
+        height:190px;
+        margin-top:5px;
+       
+    }
+    
+    #nade{
+        font-family: Arial, Helvetica, sans-serif;
+        font-size:14px;
+        font-weight:bold;
+    }
+
+    #pag{
+        font-family:sans-serif;
+        font-size:9px;
+        margin-top:12px;
+    }
+
+    #pag a:hover{
+          color:rgb(224, 3, 3);
+    }
+
+    
+    .cartz{
+        width:90%;
+        height:180px;
+        padding:10px;
+    }
+
+    .cartz ul li img{
+               width:150px;
+               height:130px;
+    }
+
+    .cartz ul{
+        float: left;
+        display: flex;
+        align-items: center;
+    }
+
+    .cartz ul li{
+        margin-left:10px;
+        margin-top: 5px;
+    }
+
+    #best{
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bold;
+        font-size:14px;
+        margin-top:5px;
+        margin-left:10px;
+    }
+
+    .mind{
+        width:90%;
+        height:250px;
+        margin-top:20px;
+        padding:15px;
+    }
+
+    .mind ul li img{
+           margin-top:12px;
+    }
+     
+   
+
+    .mind ul{
+        float: left;
+        display: flex;
+        align-items: center;
+        gap:10px;
+    }
+
+    .mind ul li{
+        margin-left:19px;
+       
+    }
+
+    #cos{
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bold;
+        font-size:14px;
+        margin-left:19px;
+        margin-top:5px;
+       }
+
+       #A1{
+        font-family:Arial;
+        font-size:9px;
+        margin-left:8px;
+       }
+
+       #A1 a:hover{
+              color:rgb(161, 11, 11);
+       }
+
+       #med{
+        font-family:sans-serif;
+        font-size:10px;
+        width:120px;
+        margin-left:4px;
+        color:white;
+       
+        background-color:rgb(209, 0, 0);
+       }
+
+       #spa{
+        font-family:sans-serif;
+        font-weight: bold;
+        font-size:9px;
+        color: rgb(209, 7, 7);
+        margin-left:10px;
+        
+       }
+
+      #y4{
+        font-size:10px;
+        
+      }
+
+      #mmm{
+        font-size:12px;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+
+      .lis{
+        font-size:10px;
+        font-family:Impact,;
+      }
+
+      #yit{
+        font-size:9px;
+        font-family:sans-serif;
+        font-weight: lighter;
+        margin-top:5px;
+      }
+
+      #yite{
+        font-size:9px;
+        font-family:sans-serif;
+        font-weight: lighter;
+        }
+
+    #yited{
+        font-size:9px;
+        font-family:sans-serif;
+        
+        }
+
+        .Off{
+            width:260px;
+            height:280px;
+            padding:20px;
+        }
+
+        .Off img{
+            width:220px;
+            height:190px;
+            margin-top:5px;
+        }
+
+        #off{
+            font-family:Arial, Helvetica, sans-serif;
+            font-size:14px;
+           font-weight: bold;
+        }
+      
+
+        #ofe{
+            font-family:Arial, Helvetica, sans-serif;
+            font-size:9px;
+            margin-top:12px;
+        }
+
+        #ofe a:hover{
+            color: rgb(224, 2, 2);
+        }
+
+        .slop{
+            width:260px;
+            height:280px;
+            padding:20px;
+        }
+
+        .slop img{
+            width:220px;
+            height:190px;
+            margin-top:5px;
+        }
+
+        .plan{
+            width:260px;
+            height:280px;
+            padding:20px;
+        }
+
+
+        .plan img{
+            width:220px;
+            height:190px;
+            margin-top:5px;
+        }
+
+
+        .best{
+            width:100%;
+            height:160px;
+            
+        }
+
+        .best ul li img{
+            width:100px;
+            height:130px;
+            
+        }
+
+        .best ul{
+            float: left;
+            display: flex;
+            align-items: center;
+            gap:10px;
+        }
+
+        .best ul li{
+           margin-left:22px;
+           margin-top:10px;
+        }
+        
+
+        #light{
+            font-family: Arial, Helvetica, sans-serif;
+            font-size:14px;
+            font-weight:bold;
+            margin-left:20px;
+            padding-top:10px;
+            
+        }
+
+
+        .lig{
+            width:100%;
+            height:250px;
+            margin-top:15px;
+        }
+
+        .lig ul li img{
+                width:120px;
+                height:120px;
+        }
+
+        .lig ul{
+            float: left;
+            display: flex;
+            align-items: center;
+            gap:8px;
+        }
+       
+
+        .lig ul li{
+            margin-left:19px;
+            margin-top:10px;
+        }
+
+        #stop{
+            font-family: Arial, Helvetica, sans-serif;
+            font-size:14px;
+            font-weight: bold;
+            margin-left:17px;
+            padding-top:20px;
+        }
+
+       
+       #stopp{
+        font-size:9px;
+        margin-left:10px;
+        
+       }
+
+
+       #spak{
+        font-size:11px;
+        background-color:rgb(183, 6, 6);
+        font-family: sans-serif;
+        text-align: center;
+        color:white;
+       }
+
+       #koyness{
+        margin-left:5px;
+        font-size:10px;
+        font-family: sans-serif;
+        color:rgb(183, 6, 6);
+       }
+      
+       #dol{
+        font-size:10px;
+       }
+
+       #doll{
+        font-size:13px;
+        font-family:sans-serif;
+
+       }
+
+       #dul{
+          font-size:8px;
+          font-family:sans-serif;
+          font-weight: lighter;
+       }
+
+       #duls{
+          font-size:10px;
+       }
+
+
+       .God{
+        width:100%;
+        height:180px;
+        padding:10px;
+        margin-top:20px;
+       }
+
+       .God ul li img{
+             width:130px;
+             height:120px;
+       }
+
+       .God ul{
+            float: left;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+       }
+
+       .God ul li{
+             margin-left:20px;
+             margin-top:10px;
+       }
+
+       #Bell{
+        font-family: Arial, Helvetica, sans-serif;
+        font-size:14px;
+        font-weight:bold;
+        margin-left:18px;
+       }
+
+
+       .Glod{
+        width:100%;
+        height:440px;
+        background-color:white;
+        position: relative;
+        bottom:110px;
+        text-align: center;
+        
+       }
+
+       .puls{
+       
+        border-bottom: 1px solid rgb(229, 226, 226);
+        padding:15px;
+       }
+
+
+       .diss ul li img{
+              width:100px;
+              height:110px;
+             
+       }
+
+       .diss ul{
+           float: left;
+           display: flex;
+           align-items: center;
+          
+       }
+
+       .diss ul li{
+        margin-left:40px;
+       }
+
+       #area{
+        font-family: Arial, Helvetica, sans-serif;
+        font-size:12px;
+        font-weight:bolder;
+        margin-right:60px;
+        margin-top:10px;
+       }
+
+       #Arel{
+        font-family:sans-serif;
+        font-weight: lighter;
+        font-size:10px;
+        margin-left:270px;
+       }
+
+       #flap{
+           font-family: sans-serif;
+           font-size:10px;
+           text-align: justify;
+       }
+
+      
+       #Reb{
+        font-size:8px;
+       }
+
+       #Emp{
+          font-size:8px;
+          font-family: sans-serif;
+       }
+
+       #emm{
+         font-size:12px;
+         font-family: Arial, Helvetica, sans-serif;
+         margin-right:60px;
+       }
+
+       #Empy{
+        font-size:9px;
+        margin-right:60px;
+       }
+      #Empi{
+        font-family: Arial, Helvetica, sans-serif;
+        font-size:9px;
+        margin-right:60px;
+      }
+
+      #flap a:hover{
+        color:rgb(180, 0, 0);
+      }
+
+      #Emp a:hover{
+        color:rgb(183, 8, 8);
+      }
+     
+
+      #post{
+        font-family: Arial, Helvetica, sans-serif;
+        font-size:10px;
+        text-align: justify;
+        /* margin-left:30px; */
+      }
+
+      #post a:hover{
+        color: rgb(180, 0, 0);
+      }
+
+      #pul{
+        font-family: Arial, Helvetica, sans-serif;
+        font-size:9px;
+      }
+
+      #pul a:hover{
+              color:red;
+      }
+
+
+      #view{
+        font-family: sans-serif;
+        font-size:8px;
+      }
+
+      #pol{
+        font-family: sans-serif;
+        font-size:11px;
+      }
+      
+
+      #sta{
+        font-family: Arial, Helvetica, sans-serif;
+        font-size:10px;
+        text-align: justify;
+      }
+  
+      #sta a:hover{
+        color: rgb(182, 0, 0);
+      }
+      #pas{
+        font-size:8px;
+        font-family: sans-serif;
+      }
+
+      #pro{
+        font-family:Arial, Helvetica, sans-serif;
+        font-size:11px;
+      }
+
+      #tues{
+        font-family: sans-serif;
+        font-size:8px;
+        font-weight:bold;
+      }
+
+      .plot{
+        border-bottom: 1px solid rgb(229, 226, 226);
+        margin-top:290px;
+        width:95%;
+        margin-left:20px;
+      }
+
+      .plotss{
+        text-align: center;
+        margin-top:20px;
+       
+      }
+    
+      #slip{
+        font-family: Arial, Helvetica, sans-serif;
+        font-size:10px;
+      }
+      
+      .plotss button{
+        width:180px;
+        font-size:9px;
+        height:20px;
+        border:none;
+        background-color:rgb(230, 169, 0);
+        cursor:pointer;
+        border-radius:5px;
+        
+      }
+
+      #slipe{
+        font-family:sans-serif;
+        font-size:8px;
+        margin-top:5px;
+      }
+
+      
+
+      .plote{
+        border-top: 1px solid rgb(229, 226, 226);
+        margin-top:10px;
+        width:100%;
+       
+      }
+
+      .foot{
+        width:100%;
+        height:30px;
+        background-color:rgba(1, 18, 35, 0.711);
+        position: relative;
+        bottom:110px;
+        text-align: center;
+        cursor:pointer;
+      }
+
+      #fot{
+        font-size:10px;
+        font-family:sans-serif;
+        padding-top:10px;
+        
+      }
+      
+      #fot a{
+        color:white;
+      }
+
+      .flop{
+        width:100%;
+        height:300px;
+        background-color:rgba(1, 18, 35, 0.852);
+        position: relative;
+        bottom:110px;
+        
+        color:white;
+      }
+
+      .flop ul{
+            float: left;
+            display: flex;
+            align-items: center;
+            gap: 25px;
+      }
+
+      #gst{
+        font-family: Arial, Helvetica, sans-serif;
+        font-size:11px;
+        font-weight: bold;
+        margin:px;
+      }
+
+      .flop ul li{
+        margin-left:65px;
+       
+        
+        font-family: Arial, Helvetica, sans-serif;
+
+      }
+
+      #blog{
+        font-family:Arial, sans-serif;
+        font-size:9px;
+        text-align:start ;
+        text-decoration:none;
+        line-height:20px;
+      }
+
+      #blog a{
+        color: white;
+        
+      }
+
+      #blog1{
+        font-family:Arial, sans-serif;
+        font-size:9px;
+        text-align:start ;
+        text-decoration:none;
+        line-height:20px;
+      }
+
+      #blog1 a{
+        color: white;
+       
+      }
+     
+
+      .diva{
+        width:100%;
+        height:80px;
+        background-color:rgba(1, 18, 35, 0.852);
+        position: relative;
+        bottom:110px;
+      }
+ 
+      #boss{
+        border-top: 1px solid rgb(75, 73, 73);
+        width:100%;
+      }
+
+      .Ama img{
+        width:60px;
+        margin-left:12px;
+        margin-top:5px;
+        
+      }
+
+      #bless{
+        width:80px;
+        height:20px;
+        font-size:9px;
+        border: 0.1px solid white;
+        color: rgb(220, 209, 209);
+        text-align: center;
+        padding:4px;
+        font-family: Arial,  sans-serif;
+        border-radius:2px;
+        cursor: pointer;
+      
+      }
+
+       
+     .dleep{
+        width:100px;
+        height:20px;
+        font-size:9px;
+        border: 0.1px solid white;
+        color: rgb(218, 209, 209);
+        font-family: Arial, sans-serif;
+        text-align: center;
+        padding:4px;
+        cursor:pointer;
+        border-radius:2px;
+        margin-top:5px;
+     }
+
+
+     .bleep{
+        width:100px;
+        height:20px;
+        font-size:9px;
+        border: 0.1px solid white;
+        color: rgb(218, 209, 209);
+        font-family: Arial, sans-serif;
+        text-align: center;
+        padding:4px;
+        cursor:pointer;
+        border-radius:2px;
+        margin-top:5px;
+     }
+      #bless {
+        /* color: white; */
+      }
+     
+
+      .diva ul{
+        float: left;
+        display: flex;
+        margin-left:100px;
+      }
+
+      .diva ul li{
+        margin-top:20px;
+        margin-left:5px;
+      }
+
+
+      .dropdown{
+        display: block;
+        text-decoration: none;
+        color:black;
+        padding:5px 10px;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size:12px;
+       
+      }
+
+      .dropdown .content{
+        display:none;
+        position: absolute;
+        background-color:#f5f5f5;
+        width:200px;
+        height:150px;
+        box-shadow: 2px 2px 5px rgba(197, 197, 197, 0.857);
+        /* z-index:1000%; */
+      }
+
+      .dropdown:hover .content{
+        display: block;
+      }
+
+      .dropdown .content a{
+       color: blue;
+      }
+      
+
+      .lag{
+        width: 100%;
+        height:380px;
+        background-color:rgba(2, 4, 10, 0.931);
+        position: relative;
+        bottom:110px;
+      }
+
+     #mytable{
+      width:100%;
+      font-size:12px;
+      
+      display: table-row-group;
+      vertical-align: middle;
+      
+     }
+
+     tr,td{
+      
+      padding-left:25px;
+      font-size:10px;
+      font-family: Arial, Helvetica, sans-serif;
+      font-weight:bold;
+     }
+    
+
+     #tag{
+      font-family:sans-serif;
+      font-size:8px;
+     }
+    .lag a{
+      color: rgba(157, 161, 162, 0.789);
+    }
+
+    
+     
+     .dliz{
+     text-align: center;
+     
+     }
+     .dliz ul{
+      float: right;
+      display: flex;
+      gap:10px;
+      align-items: center;
+      margin-right:250px;
+     }
+     .dliz ul li{
+      font-family: Arial, sans-serif;
+      font-size:10px;
+      font-weight: bold;
+      margin-top:20px;
+      text-align: center;
+      
+     }
+
+     .dliz a{
+      color: white;
+     }
+     #End{
+      font-family: sans-serif;
+      font-size:10px;
+      margin-right:40px;
+      color: white;
+     }
+   
+     
+     
+     
+
+     
+    
+      
